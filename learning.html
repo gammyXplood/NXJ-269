@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NADIR X JAHID - Learning</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Page Transition Overlay -->
+    <div class="page-transition"></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scrollBar"></div>
+    </div>
+
+    <!-- Global Controls -->
+    <div class="global-controls">
+        <button id="theme-toggle" class="control-btn magnetic-btn" title="Toggle Theme">🌓</button>
+        <button id="audio-toggle" class="control-btn magnetic-btn" title="Toggle Audio">🎵</button>
+        <audio id="bg-music" loop preload="none">
+            <source src="landing%20song.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- Back to Top -->
+    <button id="back-to-top" class="control-btn magnetic-btn hidden" title="Back to Top">↑</button>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor hide-on-mobile"></div>
+    <div class="cursor-follower hide-on-mobile"></div>
+
+    <div class="page-wrapper">
+        <!-- Minimal Particles (Desktop) -->
+        <div class="particle p1"></div>
+        <div class="particle p2"></div>
+        <div class="particle p3"></div>
+
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo">NADIR <span class="accent">X</span> JAHID</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sports.html">Sports</a></li>
+                    <li><a href="learning.html" class="active">Learning</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+
+        <main class="page-container">
+            <h1 class="page-title fade-in gradient-text">Continuous Learning</h1>
+            <p class="page-subtitle fade-in delay-1">Expanding our minds through technology and education.</p>
+
+            <div class="grid-container fade-in delay-2">
+                <div class="card glass tilt-card">
+                    <div class="anim-icon web-anim">
+                        <div class="code-bracket">&lt;/&gt;</div>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Building responsive and modern web applications.</p>
+                </div>
+                <div class="card glass tilt-card">
+                    <div class="anim-icon design-anim">
+                        <div class="pen">✒️</div>
+                    </div>
+                    <h3>Design</h3>
+                    <p>Crafting beautiful and intuitive user interfaces.</p>
+                </div>
+                <div class="card glass tilt-card">
+                    <div class="anim-icon strategy-anim">
+                        <div class="book-icon">📖</div>
+                        <div class="sparkles">✨</div>
+                    </div>
+                    <h3>Strategy</h3>
+                    <p>Developing problem-solving skills for complex challenges.</p>
+                </div>
+            </div>
+
+            <div class="section-divider reveal fade-in"></div>
+
+            <!-- Interactive Knowledge Cards (Flip Cards) -->
+            <section class="learning-section reveal fade-up mt-5">
+                <h2 class="section-title glow-text">Knowledge Bytes</h2>
+                <div class="flip-grid">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front glass">
+                                <h3>🏛️ History</h3>
+                                <p>Hover to uncover</p>
+                            </div>
+                            <div class="flip-card-back glass glow-border">
+                                <h3>Did you know?</h3>
+                                <p>The first computer programmer was Ada Lovelace in the 1840s.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front glass">
+                                <h3>🔬 Science</h3>
+                                <p>Hover to uncover</p>
+                            </div>
+                            <div class="flip-card-back glass glow-border">
+                                <h3>Did you know?</h3>
+                                <p>There are more trees on Earth than stars in the Milky Way galaxy.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front glass">
+                                <h3>💻 Technology</h3>
+                                <p>Hover to uncover</p>
+                            </div>
+                            <div class="flip-card-back glass glow-border">
+                                <h3>Did you know?</h3>
+                                <p>The first domain name ever registered was Symbolics.com in 1985.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="section-divider reveal fade-in"></div>
+
+            <!-- Animated Book UI -->
+            <section class="learning-section reveal fade-up mt-5">
+                <h2 class="section-title glow-text">The Digital Library</h2>
+                <div class="book-ui-container">
+                    <div class="book">
+                        <div class="book-cover glass">
+                            <h3>Mastering Web Dev</h3>
+                            <p class="author">By NADIR X JAHID</p>
+                            <div class="open-hint">Hover to open</div>
+                        </div>
+                        <div class="book-page glass">
+                            <h4>Chapter 1: The Basics</h4>
+                            <p>Every great application begins with a solid foundation. HTML provides the structure, CSS
+                                brings the beauty, and JavaScript brings it to life.</p>
+                            <p>Keep learning, keep building.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="section-divider reveal fade-in"></div>
+
+            <!-- Expandable Topics (Accordion) -->
+            <section class="learning-section reveal fade-up mt-5">
+                <h2 class="section-title glow-text">Deep Dive Topics</h2>
+                <div class="accordion-container">
+                    <div class="accordion-item glass">
+                        <button class="accordion-header">
+                            <span>Advanced JavaScript Concepts</span>
+                            <span class="icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Understanding closures, async/await, and the event loop is crucial for mastering modern
+                                web development. These concepts allow for non-blocking UI and powerful state management.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="accordion-item glass">
+                        <button class="accordion-header">
+                            <span>UI/UX Principles</span>
+                            <span class="icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p>A good user interface should be invisible. Prioritize accessibility, clear visual
+                                hierarchies, and responsive design to ensure your applications can be used by anyone,
+                                anywhere.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item glass">
+                        <button class="accordion-header">
+                            <span>Backend Architecture</span>
+                            <span class="icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Building scalable REST APIs or GraphQL endpoints requires a solid understanding of
+                                database design, authentication workflows, and serverless computing.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="section-divider reveal fade-in"></div>
+
+            <!-- Study Tips -->
+            <section class="learning-section reveal fade-up mt-5">
+                <h2 class="section-title glow-text">Productivity & Study Tips</h2>
+                <div class="tips-grid">
+                    <div class="tip-card glass tilt-card">
+                        <div class="tip-icon">🍅</div>
+                        <h4>Pomodoro Technique</h4>
+                        <p>Work for 25 minutes, then take a 5-minute break. This keeps your mind fresh.</p>
+                    </div>
+                    <div class="tip-card glass tilt-card">
+                        <div class="tip-icon">💧</div>
+                        <h4>Stay Hydrated</h4>
+                        <p>Your brain needs water to function at its peak. Keep a bottle nearby.</p>
+                    </div>
+                    <div class="tip-card glass tilt-card">
+                        <div class="tip-icon">📝</div>
+                        <h4>Active Recall</h4>
+                        <p>Test yourself instead of just re-reading notes. It builds stronger neural pathways.</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>&copy; 2026 NADIR X JAHID. All Rights Reserved.</p>
+        </footer>
+    </div> <!-- End page-wrapper -->
+
+    <script src="script.js"></script>
+</body>
+
+</html>

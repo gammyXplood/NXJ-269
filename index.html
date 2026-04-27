@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NADIR X JAHID - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Page Transition Overlay -->
+    <div class="page-transition"></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scrollBar"></div>
+    </div>
+
+    <!-- Global Controls -->
+    <div class="global-controls">
+        <button id="theme-toggle" class="control-btn magnetic-btn" title="Toggle Theme">🌓</button>
+        <button id="audio-toggle" class="control-btn magnetic-btn" title="Toggle Audio">🎵</button>
+        <audio id="bg-music" loop preload="none">
+            <source src="landing%20song.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- Back to Top -->
+    <button id="back-to-top" class="control-btn magnetic-btn hidden" title="Back to Top">↑</button>
+
+    <!-- Intro Loader -->
+    <div class="loader-overlay">
+        <div class="loader-content">
+            <div class="loader-logo">NADIR <span class="accent">X</span> JAHID</div>
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor hide-on-mobile"></div>
+    <div class="cursor-follower hide-on-mobile"></div>
+
+    <div class="page-wrapper">
+        <!-- Minimal Particles (Desktop) -->
+        <div class="particle p1"></div>
+        <div class="particle p2"></div>
+        <div class="particle p3"></div>
+
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo">NADIR <span class="accent">X</span> JAHID</a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="sports.html">Sports</a></li>
+                    <li><a href="learning.html">Learning</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+
+        <header class="hero">
+            <div class="hero-bg-fx"></div>
+            <div class="hero-content">
+                <h1 class="reveal fade-up gradient-text">Welcome to NADIR X JAHID</h1>
+                <p class="reveal fade-up delay-1">Explore our journey through sports and continuous learning.</p>
+                <div class="hero-buttons reveal fade-up delay-2">
+                    <a href="sports.html" class="btn primary-btn magnetic-btn nav-link">Explore Sports</a>
+                    <a href="learning.html" class="btn secondary-btn magnetic-btn nav-link">Our Learning</a>
+                </div>
+            </div>
+        </header>
+
+        <div class="section-divider reveal fade-in"></div>
+
+        <section class="stats-section reveal fade-up">
+            <div class="stats-container">
+                <div class="stat-box glass">
+                    <h2 class="counter" data-target="150">0</h2>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-box glass">
+                    <h2 class="counter" data-target="1200">0</h2>
+                    <p>Hours Training</p>
+                </div>
+                <div class="stat-box glass">
+                    <h2 class="counter" data-target="5">0</h2>
+                    <p>Awards Won</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider reveal fade-in delay-1"></div>
+
+        <section class="slider-section reveal fade-up delay-1">
+            <h2 class="section-title glow-text">Gallery Showcase</h2>
+            <div class="slider-container glass">
+                <div class="slider-track">
+                    <div class="slide active">
+                        <h3>Achievement 1</h3>
+                        <p>Winning the championship.</p>
+                    </div>
+                    <div class="slide">
+                        <h3>Achievement 2</h3>
+                        <p>Launching our first app.</p>
+                    </div>
+                    <div class="slide">
+                        <h3>Achievement 3</h3>
+                        <p>Speaking at a tech conference.</p>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn magnetic-btn">&lt;</button>
+                    <button class="slider-btn next-btn magnetic-btn">&gt;</button>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 NADIR X JAHID. All Rights Reserved.</p>
+        </footer>
+    </div> <!-- End page-wrapper -->
+
+    <script src="script.js"></script>
+</body>
+
+</html>

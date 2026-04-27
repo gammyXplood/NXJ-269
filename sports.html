@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NADIR X JAHID - Sports</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Page Transition Overlay -->
+    <div class="page-transition"></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scrollBar"></div>
+    </div>
+
+    <!-- Global Controls -->
+    <div class="global-controls">
+        <button id="theme-toggle" class="control-btn magnetic-btn" title="Toggle Theme">🌓</button>
+        <button id="audio-toggle" class="control-btn magnetic-btn" title="Toggle Audio">🎵</button>
+        <audio id="bg-music" loop preload="none">
+            <source src="landing%20song.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- Back to Top -->
+    <button id="back-to-top" class="control-btn magnetic-btn hidden" title="Back to Top">↑</button>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor hide-on-mobile"></div>
+    <div class="cursor-follower hide-on-mobile"></div>
+
+    <div class="page-wrapper">
+        <!-- Minimal Particles (Desktop) -->
+        <div class="particle p1"></div>
+        <div class="particle p2"></div>
+        <div class="particle p3"></div>
+
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo">NADIR <span class="accent">X</span> JAHID</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sports.html" class="active">Sports</a></li>
+                    <li><a href="learning.html">Learning</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+
+        <main class="page-container">
+            <h1 class="page-title fade-in gradient-text">Our Sports</h1>
+            <p class="page-subtitle fade-in delay-1">Pushing limits and achieving excellence in the arena.</p>
+
+            <div class="grid-container fade-in delay-2">
+                <div class="card glass tilt-card">
+                    <div class="anim-icon football-anim">
+                        <div class="football">⚽</div>
+                        <div class="shadow"></div>
+                    </div>
+                    <h3>Football</h3>
+                    <p>Dominating the pitch with strategy and teamwork.</p>
+                </div>
+                <div class="card glass tilt-card">
+                    <div class="anim-icon cricket-anim">
+                        <div class="bat">🏏</div>
+                        <div class="ball">⚾</div>
+                    </div>
+                    <h3>Cricket</h3>
+                    <p>Precision striking and strategic fielding.</p>
+                </div>
+                <div class="card glass tilt-card">
+                    <div class="anim-icon track-anim">
+                        <div class="runner">🏃‍♂️</div>
+                    </div>
+                    <h3>Athletics</h3>
+                    <p>Speed, endurance, and breaking personal records.</p>
+                </div>
+            </div>
+
+            <div class="section-divider reveal fade-in"></div>
+
+            <!-- Animated Stats -->
+            <section class="sports-section stats-section reveal fade-up mt-5">
+                <h2 class="section-title glow-text">Our Achievements</h2>
+                <div class="stats-container">
+                    <div class="stat-box glass">
+                        <h2 class="counter" data-target="150">0</h2>
+                        <p>Goals Scored</p>
+                    </div>
+                    <div class="stat-box glass">
+                        <h2 class="counter" data-target="3200">0</h2>
+                        <p>Runs Made</p>
+                    </div>
+                    <div class="stat-box glass">
+                        <h2 class="counter" data-target="45">0</h2>
+                        <p>Matches Won</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="section-divider reveal fade-in"></div>
+
+            <!-- Famous Players Gallery -->
+            <section class="sports-section reveal fade-up mt-5">
+                <h2 class="section-title glow-text">Hall of Fame</h2>
+                <div class="players-grid">
+                    <div class="player-card glass tilt-card">
+                        <div class="player-avatar avatar-1"></div>
+                        <h4>Lionel Messi</h4>
+                        <p class="player-role">Football Legend</p>
+                        <p>Known for his incredible dribbling, vision, and playmaking ability on the pitch.</p>
+                    </div>
+                    <div class="player-card glass tilt-card">
+                        <div class="player-avatar avatar-2"></div>
+                        <h4>Virat Kohli</h4>
+                        <p class="player-role">Cricket Maestro</p>
+                        <p>A modern-day great with an unparalleled passion and consistency in run-scoring.</p>
+                    </div>
+                    <div class="player-card glass tilt-card">
+                        <div class="player-avatar avatar-3"></div>
+                        <h4>Usain Bolt</h4>
+                        <p class="player-role">Sprint King</p>
+                        <p>The fastest man alive, dominating the track with record-breaking speed.</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="section-divider reveal fade-in"></div>
+
+            <!-- Historic Moments Timeline -->
+            <section class="sports-section reveal fade-up mt-5">
+                <h2 class="section-title glow-text">Historic Moments</h2>
+                <div class="timeline">
+                    <div class="timeline-item glass">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>The Perfect Hat-trick</h3>
+                            <span class="timeline-date">2022 Final</span>
+                            <p>Scored three back-to-back goals in the second half, securing a massive victory.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item glass">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Century Under Pressure</h3>
+                            <span class="timeline-date">2023 Semi-Final</span>
+                            <p>A resilient 100 runs scored while the team was collapsing, single-handedly carrying the
+                                match.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item glass">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Record Breaking Sprint</h3>
+                            <span class="timeline-date">2024 Championship</span>
+                            <p>Smashed the previous 100m sprint record by a staggering 0.2 seconds.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>&copy; 2026 NADIR X JAHID. All Rights Reserved.</p>
+        </footer>
+    </div> <!-- End page-wrapper -->
+
+    <script src="script.js"></script>
+</body>
+
+</html>
